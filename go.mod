@@ -3,7 +3,7 @@ module github.com/kahnwong/workspace-init
 go 1.27.3
 
 require (
-	github.com/cli/go-gh/v2 v2.17.0
+	github.com/cli/go-gh/v2 v2.17.1
 	github.com/fatih/color v1.19.0
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/kahnwong/cli-base v0.0.0-20261023075439-f54f361d0e99
