@@ -96,6 +96,8 @@ github.com/kahnwong/cli-base v0.0.0-20260512102925-06fe226bcb0d h1:9eE1Js34TBKd7
 github.com/kahnwong/cli-base v0.0.0-20260512102925-06fe226bcb0d/go.mod h1:k2QIbUDh4mZWVoczH5CVfczQLU7nurgGeldpYtak0Ps=
 github.com/kahnwong/cli-base v0.0.0-20261023075439-f54f361d0e99 h1:mq1HzzCnyEFfRksmJo4N2jOMx8N4quoQwPrLpBNX468=
 github.com/kahnwong/cli-base v0.0.0-20261023075439-f54f361d0e99/go.mod h1:8gzSHN4nadQB7YIcM+EGyfDpvUGbN8uTzFGt8sGY6H4=
+github.com/kahnwong/cli-base v0.0.0-20261229050720-0eac461569fc h1:2Ag2qUkThhlY5U740u4bOkLhJrgBURjCb2S4sIsAwL4=
+github.com/kahnwong/cli-base v0.0.0-20261229050720-0eac461569fc/go.mod h1:8gzSHN4nadQB7YIcM+EGyfDpvUGbN8uTzFGt8sGY6H4=
 github.com/kevinburke/ssh_config v1.5.0 h1:3cPZmE54xb5j3G5xQCjSvokqNwU2uW+3ry1+PRLSPpA=
 github.com/kevinburke/ssh_config v1.5.0/go.mod h1:q2RIzfka+BXARoNexmF9gkxEX7DmvbW9P4hIVx2Kg4M=
 github.com/kevinburke/ssh_config v1.6.0 h1:J1FBfmuVosPHf5GRdltRLhPJtJpTlMdKTBjRgTaQBFY=

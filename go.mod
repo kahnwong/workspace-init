@@ -6,7 +6,7 @@ require (
 	github.com/cli/go-gh/v2 v2.17.1
 	github.com/fatih/color v1.19.0
 	github.com/go-git/go-git/v5 v5.19.5
-	github.com/kahnwong/cli-base v0.0.0-20261023075439-f54f361d0e99
+	github.com/kahnwong/cli-base v0.0.0-20261229050720-0eac461569fc
 	github.com/rs/zerolog v1.36.0
 	github.com/spf13/cobra v1.10.2
 	gopkg.in/yaml.v3 v3.0.1
